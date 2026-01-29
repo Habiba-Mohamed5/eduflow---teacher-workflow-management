@@ -1,20 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🎓 Smart Attendance & Grading System
 
-# Run and deploy your AI Studio app
+A professional management platform designed for educational institutions to automate student attendance tracking and academic grading workflows.
 
-This contains everything you need to run your app locally.
+## 🛠️ Tech Stack
+* **Frontend**: React.js & TypeScript
+* **Build Tool**: Vite
+* **Architecture**: Modular Component-Based Design
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+## ✨ Key Features
+* **Live Attendance**: Real-time tracking and logging.
+* **Grading Dashboard**: Centralized management for student scores and evaluations.
+* **Scalable Logic**: Ready for integration with larger educational databases.
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 🧠 Future AI Vision
+* **Biometric Attendance**: Integrating Face Recognition for automated check-ins.
+* **Performance Prediction**: Using ML models to predict student outcomes based on attendance trends.
